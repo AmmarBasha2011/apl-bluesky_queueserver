@@ -1,0 +1,20 @@
+{
+  "name": "bluesky_queueserver",
+  "package": "bluesky-queueserver",
+  "version": "1.0.0",
+  "title": "مكتبة bluesky_queueserver — مكتبة bluesky_queueserver للغة APL للغة APL",
+  "description": "مكتبة bluesky_queueserver للغة APL. كلمات عربية للغة APL تلف حزمة bluesky_queueserver.",
+  "entry": "bluesky_queueserver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bluesky-queueserver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bluesky_queueserver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bluesky_queueserver"
+}
